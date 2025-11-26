@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz Application</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <div class="instruction-container" id="instructionBox">
+    <h2>Welcome to the Quiz! 🎉</h2>
+    <h3>Please read the instructions carefully:</h3>
+    <ul>
+      <li>The quiz contains <b>multiple-choice questions</b>.</li>
+      <li>Questions will appear <b>one by one</b>.</li>
+      <li>Each correct answer carries <b>2 marks</b>.</li>
+      <li>For each wrong answer, <b>1 mark will be deducted</b>.</li>
+      <li>Total duration: <b>10 minutes</b>.</li>
+      <li>After completing the quiz, your <b>score will be displayed</b>.</li>
+      <li>The answers you select will be <b>highlighted</b>.</li>
+      <li><b>Good luck! 👍</b></li>
+    </ul>
+    <button onclick="startQuiz()">Start Quiz</button>
+  </div>
+
+
+  <div class="quiz-container" id="quizBox" style="display:none;">
+    <div id="timer"></div>
+    <h2 id="question">Quiz App</h2>
+    <div id="progress"></div>
+    <div id="options"></div>
+    <button id="nextBtn" onclick="nextQuestion()">Next</button>
+    <div id="result"></div>
+    <button id="restartBtn" onclick="restartQuiz()">Restart</button>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
